@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+    <a href="https://instagram.com/yourusername"></a>
+<head>
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neha Chaudhary Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #4a1f7b;
+        }
+
+        header
+        
+         {
+            background: #540b0b;
+            color: rgba(147, 146, 204, 0.671);
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: rgb(105, 68, 68);
+            margin: 10px;
+            text-decoration: none;
+        }
+
+        section {
+            padding: 40px;
+            text-align: center;
+        }
+
+        .skills, .projects {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card {
+            border: 1px solid #ccc;
+            padding: 20px;
+            width: 200px;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #333;
+            color: #ffffff;
+            padding: 10px;
+            text-align: center;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: blue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+        .social-icons{
+  margin-top:25px;
+}
+
+.social-icons a{
+  color:white;
+  font-size:28px;
+  margin:0 12px;
+  transition:0.3s;
+}
+
+.social-icons a:hover{
+  color:#38bdf8;
+  transform:scale(1.2);
+}
+.skills{
+  padding:80px 10%;
+}
+
+.skills h2{
+  text-align:center;
+  font-size:40px;
+  margin-bottom:40px;
+  color:#38bdf8;
+}
+
+.skill{
+  margin-bottom:25px;
+}
+
+.skill p{
+  margin-bottom:10px;
+  font-size:18px;
+}
+
+.progress{
+  width:100%;
+  height:20px;
+  background:#1e293b;
+  border-radius:20px;
+  overflow:hidden;
+}
+
+.progress-bar{
+  height:100%;
+  border-radius:20px;
+  animation:load 2s ease;
+}
+
+.html{
+  width:90%;
+  background:#f97316;
+}
+
+.css{
+  width:85%;
+  background:#38bdf8;
+}
+
+.js{
+  width:70%;
+  background:#facc15;
+}
+
+.python{
+  width:80%;
+  background:#22c55e;
+}
+
+@keyframes load{
+  from{
+    width:0;
+  }
+}
+#theme-toggle{
+  padding:10px 15px;
+  border:none;
+  border-radius:20px;
+  cursor:pointer;
+  font-size:18px;
+  background:#38bdf8;
+  color:white;
+}
+
+.light-mode{
+  background:white;
+  color:black;
+}
+
+.light-mode nav{
+  background:rgba(255,255,255,0.8);
+}
+
+.light-mode nav ul li a{
+  color:black;
+}
+
+.light-mode p{
+  color:#334155;
+}
+
+.light-mode .progress{
+  background:#cbd5e1;
+}
+
+   #particles{
+  position:fixed;
+  width:100%;
+  height:100%;
+  top:0;
+  left:0;
+  z-index:-1;
+  overflow:hidden;
+}
+
+.particle{
+  position:absolute;
+  width:10px;
+  height:10px;
+  background:rgba(255,255,255,0.5);
+  border-radius:50%;
+  animation:float 10s linear infinite;
+}
+
+@keyframes float{
+
+  0%{
+    transform:translateY(100vh) scale(0);
+    opacity:0;
+  }
+
+  50%{
+    opacity:1;
+  }
+
+  100%{
+    transform:translateY(-10vh) scale(1);
+    opacity:0;
+  }
+}
+  h2{
+  margin-top:15px;
+  font-size:28px;
+  color:#38bdf8;
+  height:40px;
+}
+
+#typing{
+  border-right:3px solid #043347;
+  padding-right:5px;
+  animation:blink 0.7s infinite;
+}
+
+@keyframes blink{
+  50%{
+    border-color:transparent;
+  }
+}
+#skills
+.skill-box i{
+  font-size:40px;
+  color:#b1991d;
+  margin-bottom:15px;
+  display:block;
+  transition:0.3s;
+}
+
+.skill-box:hover i{
+  transform:scale(1.2);
+  color:#60a5fa;
+}.skills-grid{
+  display:flex;
+  justify-content:space-between;
+  gap:20px;
+  flex-wrap:wrap; /* keeps responsive */
+}
+.skill-box{
+  flex:1;
+  min-width:220px;
+  background:#1e293b;
+  padding:25px;
+  border-radius:15px;
+  text-align:center;
+  transition:0.3s;
+}
+
+.skill-box:hover{
+  transform:translateY(-10px);
+  border:1px solid #38bdf8;
+}
+.skill-box p,h3{ color: #e9e4e4;}
+#aboutme
+.about p{ color: #f3ecec;}
+
+
+    </style>
+</head>
+
+<body>
+<div id="particles"></div>
+<header> 
+    
+    <h1>Neha Chaudhary</h1>
+    <p>QA Tester | CSIT Graduate</p>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+       
+    </nav>
+    <nav>
+        <ul><button id="theme-toggle">🌙</button></ul>
+    </nav>
+    <div class="social-icons">
+
+  <a href="#">
+    <i class="fab fa-facebook"></i>
+  </a>
+
+  <a href="#">
+    <i class="fab fa-instagram"></i>
+  </a>
+
+  <a href="#">
+    <i class="fab fa-linkedin"></i>
+  </a>
+
+  <a href="#">
+    <i class="fab fa-github"></i>
+  </a>
+
+</div>
+<section class="skills">
+
+  <h2>My Skills</h2>
+
+  <div class="skill">
+    <p>HTML</p>
+    <div class="progress">
+      <div class="progress-bar html"></div>
+    </div>
+  </div>
+
+  <div class="skill">
+    <p>CSS</p>
+    <div class="progress">
+      <div class="progress-bar css"></div>
+    </div>
+  </div>
+
+  <div class="skill">
+    <p>JavaScript</p>
+    <div class="progress">
+      <div class="progress-bar js"></div>
+    </div>
+  </div>
+
+  <div class="skill">
+    <p>Python</p>
+    <div class="progress">
+      <div class="progress-bar python"></div>
+    </div>
+  </div>
+
+</section>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <img src="C:\Users\HP\OneDrive\Pictures\Saved Pictures\neha1.jpg" alt="Neha Chaudhary" width="150"> 
+    <h2><span id="typing"></span></h2>
+    <section class="about">
+
+  
+
+  <p style="font-weight:bold; font-size:20px;" >
+    Hello! I’m Neha, a recent BSc. CSIT graduate from Nihareeka College, Biratnagar.
+    I am passionate about web development, software engineering, and learning new technologies.
+  </p>
+
+  <p style="font-weight:bold; font-size:20px;">
+    I have experience working with HTML, CSS, JavaScript, Python, and basic software testing tools like Selenium and Postman.
+    I enjoy building modern, responsive websites and improving my coding skills through real projects.
+  </p>
+
+  <p style="font-weight:bold; font-size:20px;">
+    My goal is to pursue a career in IT where I can apply my technical knowledge, solve real-world problems, and grow as a developer.
+    
+  </p>
+
+</section>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <!--<div class="skills">
+        <div class="card">Python</div>
+        <div class="card">Selenium</div>
+        <div class="card">SQL</div>
+        <div class="card">Postman</div>
+    </div>-->
+    <div class="skills-grid">
+
+  <div class="skill-box">
+    <i class="fa-brands fa-html5"></i>
+    <h3>Frontend</h3>
+    <p>HTML, CSS, JavaScript, Responsive Design</p>
+  </div>
+
+  <div class="skill-box">
+    <i class="fa-brands fa-python"></i>
+    <h3>Backend</h3>
+    <p>Python, Basic PHP, API Integration</p>
+  </div>
+
+  <div class="skill-box">
+    <i class="fa-solid fa-code"></i>
+    <h3>Tools</h3>
+    <p>Git, GitHub, VS Code, Postman</p>
+  </div>
+
+  <div class="skill-box">
+    <i class="fa-solid fa-bug"></i>
+    <h3>Testing</h3>
+    <p>Selenium, Manual Testing, Bug Reporting</p>
+  </div>
+
+</div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+        <div class="card" >
+            <h3 style="color: #b1991d;">QA Testing Project </h3>
+            <p style="color: #cbd5e1;">Worked on email sanitization and partner authorization using Selenium and Postman.</p>
+        </div>
+
+        <div class="card">
+            <h3 style="color: #b1991d;">Database Labs</h3>
+            <p style="color: #cbd5e1;">Performed SQL queries, joins, views, and constraints in multiple lab exercises.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: chyneha9208@email.com</p>
+    <button onclick="contactMe()">Say Hello</button>
+</section>
+
+<footer>
+    <p>© 2026 Neha Chaudhary</p>
+</footer>
+
+<script>
+    function contactMe() {
+        alert("Thanks for visiting my portfolio 😊");
+    }
+</script>
+<script>
+
+const toggleBtn = document.getElementById("theme-toggle");
+
+toggleBtn.addEventListener("click", () => {
+
+  document.body.classList.toggle("light-mode");
+
+  if(document.body.classList.contains("light-mode")){
+    toggleBtn.innerHTML = "☀️";
+  } else {
+    toggleBtn.innerHTML = "🌙";
+  }
+
+});
+
+</script>
+
+<script>
+
+const particlesContainer = document.getElementById("particles");
+
+for(let i = 0; i < 50; i++){
+
+  const particle = document.createElement("div");
+
+  particle.classList.add("particle");
+
+  particle.style.left = Math.random() * 100 + "vw";
+
+  particle.style.width = particle.style.height =
+    Math.random() * 8 + 5 + "px";
+
+  particle.style.animationDuration =
+    Math.random() * 5 + 5 + "s";
+
+  particle.style.animationDelay =
+    Math.random() * 5 + "s";
+
+  particlesContainer.appendChild(particle);
+}
+
+</script>
+<script>
+
+const text = [
+  "Web Developer",
+  "BSc CSIT Graduate",
+  "Python Programmer",
+  "Tech Enthusiast",
+  "QA Analyst"
+];
+
+let count = 0;
+let index = 0;
+let currentText = "";
+let letter = "";
+
+function type(){
+
+  if(count === text.length){
+    count = 0;
+  }
+
+  currentText = text[count];
+
+  letter = currentText.slice(0, ++index);
+
+  document.getElementById("typing").textContent = letter;
+
+  if(letter.length === currentText.length){
+
+    setTimeout(() => {
+
+      erase();
+
+    }, 1500);
+
+    return;
+  }
+
+  setTimeout(type, 100);
+}
+
+function erase(){
+
+  letter = currentText.slice(0, --index);
+
+  document.getElementById("typing").textContent = letter;
+
+  if(letter.length === 0){
+
+    count++;
+
+    setTimeout(type, 200);
+
+    return;
+  }
+
+  setTimeout(erase, 50);
+}
+
+type();
+
+</script>
+</body>
+</html>
